@@ -3,6 +3,9 @@
 This is a simple guide on how to setup, train and evaluate the segmentation models used in the paper of "Semantic segmentation and quantification of spontaneous intracerebral haemorrhage on CT images using deep learning". The segmentation pipelines used include [MONAI](https://github.com/Project-MONAI/MONAI), [BLAST-CT](https://github.com/biomedia-mira/blast-ct), and [nnU-Net](https://github.com/MIC-DKFZ/nnUNet/tree/nnunetv1). 
 
 Note that the trained models are available upon request. 
+
+The paper is available on : https://pubs.rsna.org/doi/10.1148/ryai.220096
+
 ## Data
 [TICH-2 dataset](https://pubmed.ncbi.nlm.nih.gov/29778325/)
 
