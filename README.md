@@ -13,6 +13,7 @@ The paper is available on : https://pubs.rsna.org/doi/10.1148/ryai.220096
 1. [MONAI](#MONAI)
 2. [BLAST-CT](#BLAST-CT)
 3. [nnU-Net](#nnU-Net)
+4. [Additional utilities](#Additional-utilities)
 
 # MONAI 
 Basic UNET and DeepLabv3+ model
